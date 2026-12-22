@@ -31,6 +31,11 @@
       "instruction": "Progress through the main storyline",
       "handoff_release_keys": ["W", "A", "S", "D"],
       "process_name": "Spider-Man2.exe"
+    },
+    "menghuan_pc": {
+      "instruction": "完成师门任务：找师傅领取任务，按任务类型完成（送信/巡逻/示威），回师傅处复命，循环做完 20 轮",
+      "handoff_release_keys": [],
+      "process_name": "my.exe"
     }
   }
 }
