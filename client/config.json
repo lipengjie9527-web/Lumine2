@@ -1,41 +1,76 @@
 {
   "default_instruction": "推进游戏主线剧情",
-  "default_handoff_release_keys": ["W", "A", "S", "D"],
+  "default_handoff_release_keys": [
+    "W",
+    "A",
+    "S",
+    "D"
+  ],
   "games": {
     "genshin_impact_cn": {
       "instruction": "推进游戏主线剧情，逐步探索和解锁地图",
-      "handoff_release_keys": ["W", "A", "S", "D"],
+      "handoff_release_keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
       "process_name": "YuanShen.exe"
     },
     "genshin_impact_en": {
       "instruction": "Progress through the main storyline, exploring and unlocking the map",
-      "handoff_release_keys": ["W", "A", "S", "D"],
+      "handoff_release_keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
       "process_name": "GenshinImpact.exe"
     },
     "cyberpunk_2077_cn": {
       "instruction": "推进游戏主线剧情",
-      "handoff_release_keys": ["W", "A", "S", "D"],
+      "handoff_release_keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
       "process_name": "Cyberpunk2077.exe"
     },
     "cyberpunk_2077_en": {
       "instruction": "Progress through the main storyline",
-      "handoff_release_keys": ["W", "A", "S", "D"],
+      "handoff_release_keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
       "process_name": "Cyberpunk2077.exe"
     },
     "spider_man_2_cn": {
       "instruction": "推进游戏主线剧情",
-      "handoff_release_keys": ["W", "A", "S", "D"],
+      "handoff_release_keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
       "process_name": "Spider-Man2.exe"
     },
     "spider_man_2_en": {
       "instruction": "Progress through the main storyline",
-      "handoff_release_keys": ["W", "A", "S", "D"],
+      "handoff_release_keys": [
+        "W",
+        "A",
+        "S",
+        "D"
+      ],
       "process_name": "Spider-Man2.exe"
     },
     "menghuan_pc": {
-      "instruction": "完成师门任务：找师傅领取任务，按任务类型完成（送信/巡逻/示威），回师傅处复命，循环做完 20 轮",
+      "instruction": "用鼠标自动玩梦幻西游畅玩服：优先升级和师门任务，然后做每日日常（房都尉答题、宝图、运镖、雁塔试炼、除暴安良、烧双、捉鬼、副本、帮派任务、周末活动）；师门每天 20 次、10 环一轮做完再复命；人物加点全部加敏捷（5 敏）；看到升级、技能、修炼提升提示就点确定。一直循环，自己玩。",
       "handoff_release_keys": [],
-      "process_name": "my.exe"
+      "process_name": "mhtab.exe"
     }
   }
 }
